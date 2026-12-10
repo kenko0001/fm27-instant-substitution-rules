@@ -10,7 +10,7 @@ Football Manager 27에서 즉석 결과로 경기를 진행할 때, 내 팀의 �
 
 ## 설치
 
-1. BepInEx가 처음이라면 [공식 설치 안내](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html)에 따라 `Unity.IL2CPP-win-x64`를 `fm.exe`가 있는 폴더에 압축 해제하세요. FM27을 한 번 실행한 뒤 종료하세요.
+1. BepInEx가 처음이라면 파일명이 `BepInEx-Unity.IL2CPP-win-x64-`로 시작하는 ZIP을 받으세요. `fm.exe`가 있는 폴더에 압축을 풀고 FM27을 한 번 실행한 뒤 종료하세요. [BepInEx 공식 다운로드](https://builds.bepinex.dev/projects/bepinex_be) · [공식 설치 안내](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html)
 2. `FM27.SubstitutionRules.Setup.exe`를 열고 **환경설정 → 설치 및 경로**에서 FM27 폴더를 확인하세요. 자동으로 찾지 못하면 **폴더 선택**으로 `fm.exe`가 있는 폴더를 지정하세요.
 3. **교체 규칙 설치**를 누른 뒤 FM27을 실행하세요.
 
